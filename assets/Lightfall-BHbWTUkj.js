@@ -1,4 +1,4 @@
-import{r as M,j as ye}from"./index-BVamjwrg.js";const se=8,Le=4,et=`#version 300 es
+import{r as M,j as ye}from"./index-BlBK_iaZ.js";const se=8,Le=4,et=`#version 300 es
 in vec2 aPosition;
 void main() {
   gl_Position = vec4(aPosition, 0.0, 1.0);
