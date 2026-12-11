@@ -1,13 +1,13 @@
 {
-  "_Footer-Ds9oS3VU.js": {
-    "file": "assets/Footer-Ds9oS3VU.js",
+  "_Footer-6hiFBgS5.js": {
+    "file": "assets/Footer-6hiFBgS5.js",
     "name": "Footer",
     "imports": [
       "index.html"
     ]
   },
   "index.html": {
-    "file": "assets/index-BZnwuBOz.js",
+    "file": "assets/index-D4q8ab3P.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -20,43 +20,43 @@
     ]
   },
   "src/Contacts.jsx": {
-    "file": "assets/Contacts-B4BKE-iu.js",
+    "file": "assets/Contacts-BO3S3zTF.js",
     "name": "Contacts",
     "src": "src/Contacts.jsx",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_Footer-Ds9oS3VU.js"
+      "_Footer-6hiFBgS5.js"
     ]
   },
   "src/DetailPages.jsx": {
-    "file": "assets/DetailPages-DmpbUkmo.js",
+    "file": "assets/DetailPages-BfUH9e7n.js",
     "name": "DetailPages",
     "src": "src/DetailPages.jsx",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_Footer-Ds9oS3VU.js"
+      "_Footer-6hiFBgS5.js"
     ]
   },
   "src/Industries.jsx": {
-    "file": "assets/Industries-dFLF3i7T.js",
+    "file": "assets/Industries-B1OPBGS7.js",
     "name": "Industries",
     "src": "src/Industries.jsx",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_Footer-Ds9oS3VU.js"
+      "_Footer-6hiFBgS5.js"
     ]
   },
   "src/Landing.jsx": {
-    "file": "assets/Landing-Djg3Kcb5.js",
+    "file": "assets/Landing-VhcTxzxl.js",
     "name": "Landing",
     "src": "src/Landing.jsx",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_Footer-Ds9oS3VU.js"
+      "_Footer-6hiFBgS5.js"
     ],
     "dynamicImports": [
       "src/components/react-bits/CountUp.jsx",
@@ -64,7 +64,7 @@
     ]
   },
   "src/components/react-bits/CountUp.jsx": {
-    "file": "assets/CountUp-nBRcbXG5.js",
+    "file": "assets/CountUp-CE0CT_E3.js",
     "name": "CountUp",
     "src": "src/components/react-bits/CountUp.jsx",
     "isDynamicEntry": true,
@@ -73,7 +73,7 @@
     ]
   },
   "src/components/react-bits/Lightfall.jsx": {
-    "file": "assets/Lightfall-Bh-80K1q.js",
+    "file": "assets/Lightfall-CdYwYRJX.js",
     "name": "Lightfall",
     "src": "src/components/react-bits/Lightfall.jsx",
     "isDynamicEntry": true,
