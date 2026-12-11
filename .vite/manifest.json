@@ -1,0 +1,88 @@
+{
+  "_Footer-BJxxo5Hz.js": {
+    "file": "assets/Footer-BJxxo5Hz.js",
+    "name": "Footer",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "index.html": {
+    "file": "assets/index-BVamjwrg.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/Landing.jsx",
+      "src/Industries.jsx",
+      "src/Contacts.jsx",
+      "src/DetailPages.jsx",
+      "src/DetailPages.jsx"
+    ]
+  },
+  "src/Contacts.jsx": {
+    "file": "assets/Contacts-Dx8vkv7q.js",
+    "name": "Contacts",
+    "src": "src/Contacts.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_Footer-BJxxo5Hz.js"
+    ]
+  },
+  "src/DetailPages.jsx": {
+    "file": "assets/DetailPages-DZrIp4jW.js",
+    "name": "DetailPages",
+    "src": "src/DetailPages.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_Footer-BJxxo5Hz.js"
+    ]
+  },
+  "src/Industries.jsx": {
+    "file": "assets/Industries-DvlpC0UI.js",
+    "name": "Industries",
+    "src": "src/Industries.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_Footer-BJxxo5Hz.js"
+    ]
+  },
+  "src/Landing.jsx": {
+    "file": "assets/Landing-DZLsSLKY.js",
+    "name": "Landing",
+    "src": "src/Landing.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_Footer-BJxxo5Hz.js"
+    ],
+    "dynamicImports": [
+      "src/components/react-bits/CountUp.jsx",
+      "src/components/react-bits/Lightfall.jsx"
+    ]
+  },
+  "src/components/react-bits/CountUp.jsx": {
+    "file": "assets/CountUp-BsByaYza.js",
+    "name": "CountUp",
+    "src": "src/components/react-bits/CountUp.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  },
+  "src/components/react-bits/Lightfall.jsx": {
+    "file": "assets/Lightfall-BlTYfIEk.js",
+    "name": "Lightfall",
+    "src": "src/components/react-bits/Lightfall.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  },
+  "style.css": {
+    "file": "assets/style-CbScd3b1.css",
+    "src": "style.css"
+  }
+}
